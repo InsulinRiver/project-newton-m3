@@ -1,0 +1,18 @@
+Pinned environment for Milestone 3 reproduction
+
+route-b upstream: ColombanD/open-source-game-theory, branch colomban-route-b
+  commit 3f994641ad0d28728ea0a282631c1a09abbc765a
+
+arith/lean-toolchain     3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71   (leanprover/lean4:v4.33.1)
+arith/lakefile.toml      1ff502797d9635b0e24308d1fe0e522d8c85c3564bad3a98ceef5eded5040bab
+arith/lake-manifest.json c47a3c73a5d3ebdbc0b597876b3d64225737909a995ff99e3fab5d6316ca8d47
+
+Lean 4.33.1 commit       819816b2e0a3bf405af45ae5c7af2491d8f5bee6
+Foundation rev           58c76ac8b26cfda45d0d5430511750489d39b25a
+mathlib rev              0df444a360eaa60ab8c11dca51a86af692955474
+lean4export commit       15f6055e299ad5b89345e533cc2192f4cc00f659
+nanoda_lib commit        0da9f98feadd3a0a2ef4b3dbcf52a298a6fef929
+nanoda_bin SHA-256       3b33b5cfd55af05f4c2b61e65d1bc10ede1f36cc307eb0343474fdf78c094ff8
+
+pins59.sorted.txt        85b37316a4ee6af9def8ea52b27177fb1ea3933543003d7c2b59ea668014e075   (59 files; manifest checked in the recorded runs)
+pins_all65.sorted.txt    04bbdf97e8a8a2c5ebdb610c3a0c7dbcaef85370d99a5d202339c97128d2f40e   (65 files; adds Family.lean, Uniform.lean, Necessitation/*.lean and one notes file)

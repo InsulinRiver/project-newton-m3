@@ -1,0 +1,14 @@
+# Lean / Lake build products
+.lake/
+build/
+*.olean
+*.ilean
+*.trace
+
+# Kernel export and checker outputs
+*.ndjson
+nanoda_config.json
+
+# Editor and OS files
+*~
+.DS_Store

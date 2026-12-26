@@ -1,0 +1,21 @@
+THIRD-PARTY NOTICES
+
+All components below are pinned for exact reproducibility. None is bundled in this package.
+
+| Component | Source / pinned commit | License | Bundled here? |
+|---|---|---|---|
+| Lean 4 | leanprover/lean4 v4.33.1 (819816b2e0a3bf405af45ae5c7af2491d8f5bee6) | Apache-2.0 | No (installed via elan) |
+| Mathlib4 | leanprover-community/mathlib4 0df444a360eaa60ab8c11dca51a86af692955474 | Apache-2.0 | No (fetched via lake) |
+| FormalizedFormalLogic / Foundation | FormalizedFormalLogic/Foundation 58c76ac8b26cfda45d0d5430511750489d39b25a | Apache-2.0 | No (fetched via lake) |
+| lean4export | leanprover/lean4export 15f6055e299ad5b89345e533cc2192f4cc00f659 | Apache-2.0 | No |
+| nanoda_lib (nanoda_bin) | ammkrn/nanoda_lib 0da9f98feadd3a0a2ef4b3dbcf52a298a6fef929 | Apache-2.0 | No |
+| ColombanD/open-source-game-theory (route-b) | branch colomban-route-b, commit 3f994641ad0d28728ea0a282631c1a09abbc765a | NO LICENSE (all rights reserved) | NO. Pinned by commit and SHA-256 only; see ATTRIBUTION.md |
+
+Upstream route-b authors: Colomban Duclaux, Riccardo Formenti, Pepijn Cobben, Bernhard Schölkopf, Zhijing Jin.
+
+Project Newton files in this package are licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Upstream license notes (carried over from the pre-release license-status file):
+
+- The files pins/pins59.sorted.txt and pins/pins_all65.sorted.txt contain only file paths and SHA-256 digests, so that reproducers can check a copy of route-b that they obtain themselves from the upstream repository.
+- The six Lean files in ArithS/ import modules of route-b and of its dependencies. Importing a module at build time does not redistribute it. M3.3 refers to FairBot-side results of route-b (family_found and related lemmas) by name and states explicit cutoff functions transcribed from the witnesses constructed in those proofs; the upstream source text itself is not copied into this package.

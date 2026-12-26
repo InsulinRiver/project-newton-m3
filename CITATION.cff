@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite it as below and cite the upstream works listed in ATTRIBUTION.md."
+title: "Project Newton Milestone 3: Explicit Bounded Payor, Gapped PayorBot, and PayorBot vs. FairBot Cutoff Comparison in TAct (Lean 4)"
+type: software
+repository-code: "https://github.com/InsulinRiver/project-newton-m3"
+license: Apache-2.0
+date-released: "2026-12-26"
+authors:
+  - name: "Project Newton"
+keywords:
+  - Lean 4
+  - bounded provability
+  - parametric bounded Payor
+  - MAIS-O20
+  - formal verification
+references:
+  - type: article
+    authors:
+      - family-names: Levine
+        given-names: Lionel
+    title: "Math for AI safety: an invitation for mathematicians"
+    year: 2026
+    identifiers:
+      - type: other
+        value: "arXiv:2609.15289"
+  - type: software
+    title: "open-source-game-theory (branch colomban-route-b)"
+    authors:
+      - family-names: Duclaux
+        given-names: Colomban
+      - family-names: Formenti
+        given-names: Riccardo
+      - family-names: Cobben
+        given-names: Pepijn
+      - family-names: Schölkopf
+        given-names: Bernhard
+      - family-names: Jin
+        given-names: Zhijing
+    repository-code: "https://github.com/ColombanD/open-source-game-theory"
+    commit: "3f994641ad0d28728ea0a282631c1a09abbc765a"
+  - type: article
+    authors:
+      - family-names: Critch
+        given-names: Andrew
+    title: "A Parametric Resource Bound for Löb's Theorem"
+    journal: "Journal of Symbolic Logic"
+    volume: 84
+    issue: 4
+    start: 1368
+    end: 1381
+    year: 2019
